@@ -1,0 +1,14 @@
+Route,Train_No,Train_Name,Departure,Arrival,Days
+KPD-SC,20630,Sabari SF Express (SC),21:15,11:02,Mon Tue Wed Thu Fri Sat Sun
+KPD-SC,17616,Tirunelveli Kacheguda Exp (KCG),23:15,13:25,Wed
+KPD-SC,17078,Tiruchchirappalli Charlapalli Exp (CHZ),04:00,22:20,Thu
+KPD-SC,17042,Charlapalli Amrit Bharat (CHZ),08:35,00:30,Thu
+KPD-SC,17070,Kanyakumari Hyderabad Exp (SC),20:10,13:05,Fri
+KPD-SC,16733,Rameswaram Okha Exp (KCG),09:30,23:20,Sat
+KPD-SC,16354,Nagercoil Kacheguda Exp (KCG),22:20,12:40,Sat
+KPD-SC,22716,Madurai Kacheguda SF Exp (KCG),23:05,12:40,Sun
+SC-KPD,20629,Sabari SF Express (SC),12:20,01:50,Mon Tue Wed Thu Fri Sat Sun
+SC-KPD,17615,Kacheguda Tirunelveli Exp (KCG),06:00,20:15,Sat
+SC-KPD,17069,Hyderabad Kanyakumari Exp (SC),15:50,07:20,Wed
+SC-KPD,16353,Kacheguda Nagercoil Exp (KCG),15:45,06:10,Sun
+SC-KPD,22715,Kacheguda Madurai SF Exp (KCG),05:30,19:40,Sat
