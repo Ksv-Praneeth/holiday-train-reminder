@@ -14,4 +14,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install pandas requests
-      - run: python reminder.py
+      - name: Run reminder script
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python reminder.py
